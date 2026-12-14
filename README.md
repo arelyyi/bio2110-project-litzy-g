@@ -14,5 +14,4 @@ Population frequencies were found through the NCBI site (https://www.ncbi.nlm.ni
 To run the NoteBook open notebooks/project.ipynb and upload in Google Colab. Run all the cells (Run all). 
 
 ## Required Python Libraries
-matplotlib
-pandas
+matplotlib and pandas
