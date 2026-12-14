@@ -15,3 +15,5 @@ To run the NoteBook open notebooks/project.ipynb and upload in Google Colab. Run
 
 ## Required Python Libraries
 matplotlib and pandas
+
+AI Tools were used to explain error messages 
